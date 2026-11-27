@@ -1,0 +1,31 @@
+
+{
+  "name": "Tokyo Lavender",
+  "version": "1.0.0",
+  "description": "Minimal lavender Tokyo Night floating dock",
+  "tags": ["minimal", "lavender", "tokyo-night"],
+  "widgets": [
+    {
+      "name": "Tokyo Lavender Dock",
+      "htmlPath": "index.html",
+      "zOrder": "top_most",
+      "shownInTaskbar": false,
+      "focused": false,
+      "resizable": false,
+      "transparent": true,
+      "presets": [
+        {
+          "name": "Floating Dock",
+          "anchor": "top_center",
+          "offsetX": "0px",
+          "offsetY": "10px",
+          "width": "1100px",
+          "height": "58px",
+          "monitorSelection": {
+            "type": "primary"
+          }
+        }
+      ]
+    }
+  ]
+}
